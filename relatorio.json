@@ -1,0 +1,59 @@
+{
+  "gerado_em": "2026-06-17",
+  "total_transacoes_validas": 20,
+  "total_transacoes_invalidas": 5,
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 5,
+      "total_credito": 6300.0,
+      "total_debito": 726.4,
+      "saldo": 5573.6,
+      "maior_valor": 3500.0,
+      "menor_valor": 95.9,
+      "media": 1405.28
+    },
+    "2026-02": {
+      "quantidade": 5,
+      "total_credito": 18500.0,
+      "total_debito": 1369.9,
+      "saldo": 17130.1,
+      "maior_valor": 15000.0,
+      "menor_valor": 199.9,
+      "media": 3973.98
+    },
+    "2026-03": {
+      "quantidade": 7,
+      "total_credito": 17800.0,
+      "total_debito": 1009.9,
+      "saldo": 16790.1,
+      "maior_valor": 12500.0,
+      "menor_valor": 99.9,
+      "media": 2687.13
+    },
+    "2026-04": {
+      "quantidade": 3,
+      "total_credito": 3500.0,
+      "total_debito": 785.0,
+      "saldo": 2715.0,
+      "maior_valor": 3500.0,
+      "menor_valor": 310.0,
+      "media": 1428.33
+    }
+  },
+  "transacoes_suspeitas": [
+    {
+      "id": 8,
+      "cliente_id": "CLI003",
+      "data": "2026-02-14",
+      "valor": 15000.0,
+      "descricao": "Transferência suspeita"
+    },
+    {
+      "id": 12,
+      "cliente_id": "CLI002",
+      "data": "2026-03-08",
+      "valor": 12500.0,
+      "descricao": "Bônus trimestral"
+    }
+  ]
+}
